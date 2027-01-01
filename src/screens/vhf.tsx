@@ -171,7 +171,7 @@ function EnableGeo(state, event) {
     };
 }
 const EnableGeoButton = () => (
-    <a class={"button"} onclick={EnableGeo}>
+    <a class={"button"} role="button" onclick={EnableGeo}>
         Search GPS
     </a>
 );

@@ -11,13 +11,16 @@
     "license": "GPL-3.0-only",
     "scripts": {
         "build": "rsbuild build",
+        "check": "npm run test && npx biome ci . && npx tsc --noEmit && npm run build",
+        "test": "rstest run tests/math.test.ts",
         "serve": "rsbuild dev --port 1226",
         "preview": "rsbuild preview",
         "format": "biome format --write"
     },
     "devDependencies": {
+        "@biomejs/biome": "^2.6",
         "@rsbuild/core": "^2.3.10",
         "@rsbuild/plugin-sass": "^2.1.1",
-        "@biomejs/biome": "^2.6"
+        "@rstest/core": "^1.0.2"
     }
 }
