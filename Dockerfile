@@ -4,7 +4,7 @@ EXPOSE 80
 # Install dependencies
 COPY package.json package-lock.json /app/
 WORKDIR /app
-RUN npm install
+RUN npm ci
 
 # Build app
 COPY . /app
